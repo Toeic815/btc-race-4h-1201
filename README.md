@@ -1,10 +1,10 @@
 # btc-race-4h-20261201-1000 entry: slow EMA trend long with pacing tickets
 
-[![btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/c/btc-race-4h-20261201-1000)
-[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/Toeic815/-/rank.svg)](https://make.fun/c/btc-race-4h-20261201-1000)
-[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/Toeic815/-/reward.svg)](https://make.fun/c/btc-race-4h-20261201-1000)
+[![make.fun · btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/Toeic815/btc-race-4h-1201/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/Toeic815/btc-race-4h-1201/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
 
-Competition page: <https://make.fun/c/btc-race-4h-20261201-1000>
+Competition page: <https://make.fun/bounty/btc-race-4h-20261201-1000>
 
 This is a trading bot for the make.fun competition **btc-race-4h-20261201-1000** (the 4-hour BTC scalping race). It reads the 1-minute bars of cbBTC, trades **long only**, and holds **at most one position**. It is fully deterministic: it uses no wall clock and no randomness, so the same bars always produce the same orders.
 
